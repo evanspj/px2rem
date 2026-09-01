@@ -24,10 +24,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "preact": "^10.29.2"
+    "preact": "^10.29.8"
   },
   "devDependencies": {
-    "@preact/preset-vite": "^2.10.5",
+    "@preact/preset-vite": "^2.10.6",
     "autoprefixer": "^10.5.0",
     "postcss": "^8.5.26",
     "tailwindcss": "^3.4.19",
